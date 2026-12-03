@@ -4,15 +4,20 @@
     "description": "Check for open Dependabot alerts",
     "main": "dist/index.js",
     "scripts": {
-      "build": "ncc build src/index.js -o dist",
-      "test": "jest --passWithNoTests"
+        "build": "ncc build src/index.js -o dist",
+        "test": "jest --passWithNoTests"
     },
     "dependencies": {
-      "@actions/core": "^1.11.1",
-      "@actions/github": "^6.0.1"
+        "@actions/core": "^1.11.1",
+        "@actions/github": "^6.0.1"
     },
     "devDependencies": {
-      "@vercel/ncc": "^0.38.4",
-      "jest": "^29.7.0"
+        "@vercel/ncc": "^0.45.0",
+        "jest": "^30.4.2"
+    },
+    "overrides": {
+        "minimatch": "11.0.10",
+        "glob": "15.0.0",
+        "undici": "6.29.1"
     }
-  }
+}
